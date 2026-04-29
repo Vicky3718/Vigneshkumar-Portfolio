@@ -101,11 +101,7 @@ nav ul li a{
     color: black;
     
 }
-.project-image{
-    padding-right: 20px;
-    image-resolution: initial;
-    image-rendering: optimizeSpeed;
-}
+
 .obj{
     padding-bottom: 20px;
     text-align: center;
